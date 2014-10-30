@@ -8,4 +8,4 @@ IdeaJDBC是由IDEAMOMENT团队开发的用于方便操作关系型数据的SQL M
 目前已实现的功能有：
 * SQL Mapping
 * Spring事务集成
-* JdbcDsLog深度集成
+* [JdbcDsLog-Exp](https://github.com/unclechen/jdbcdslog-exp)深度集成，在此感谢JdbcDsLog原作者与JdbcDsLog-exp贡献者USC，你们真的很棒
