@@ -10,6 +10,7 @@ IdeaJDBC是由IDEAMOMENT团队开发的用于方便操作关系型数据的SQL M
 # 设计目标
 
 * 围绕SQL
+  我们喜欢SQL，SQL是一门强大的命令式语言，它不仅仅是那点简单的insert/delete/update/select，它还有方便使用的函数、高效的索引、强大的计算能力。
 * 简洁
 * 高效
 * 开发、测试友好
