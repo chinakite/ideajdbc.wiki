@@ -37,3 +37,14 @@ IdeaJDBC是由IDEAMOMENT团队开发的用于方便操作关系型数据的SQL M
 * Spring事务集成
 * [JdbcDsLog-Exp](https://github.com/unclechen/jdbcdslog-exp)深度集成，在此感谢JdbcDsLog原作者与JdbcDsLog-exp贡献者USC，你们真的很棒
 * 多数据库支持
+
+我们将要实现的功能：
+* 动态条件过滤
+* 树形查询接口
+* 其他你想要的功能
+
+# 一点遗憾
+目前只支持MySQL数据库
+
+# 使用手册
+动心了吗？想试试吗？移步 这里
