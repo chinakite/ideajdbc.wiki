@@ -12,9 +12,21 @@ IdeaJDBC是由IDEAMOMENT团队开发的用于方便操作关系型数据的SQL M
 * 围绕SQL
   
   我们喜欢SQL，SQL是一门强大的命令式语言，它不仅仅是那点简单的insert/delete/update/select，它还有方便使用的函数、高效的索引、强大的计算能力。
+
 * 简洁
+
+  简洁的API，静态方法入口，忘掉那些冗长又不好读的Restrictions、Junctions吧！
+
 * 高效
+
+  SQL语句由你掌控，能多快就多快。明明可以只选3个字段的，为什么非要选出整个实体？
+
 * 开发、测试友好
+
+  程序猿：setParameter(4, "男")... 呐泥？条件又增加了一个，4号位已经不是性别啦？是不是字段顺序都要改一下？
+  
+  攻城狮：哇靠，这个语句有10个条件，是用preparedStatement执行的，我要debug一下把条件抓出来才能看下查询结果为什么不对。。。
+
 * 多库支持
 
 # Features
