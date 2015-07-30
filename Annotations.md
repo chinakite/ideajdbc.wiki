@@ -6,4 +6,4 @@ IdeaJdbc是使用Annotation来进行映射配置的。目前使用的Annotation�
 
     * dataSet
 
-表名
+        表名
