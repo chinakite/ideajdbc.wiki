@@ -47,4 +47,4 @@ IdeaJDBC是由IDEAMOMENT团队开发的用于方便操作关系型数据的SQL M
 目前只支持MySQL数据库
 
 # 使用手册
-动心了吗？想试试吗？移步 这里
+动心了吗？想试试吗？移步 [这里](Getting Start)
