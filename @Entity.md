@@ -1,15 +1,13 @@
-# **@Entity**
-
-    标识一个对象是可映射的实体。注意，IdeaJDBC里的Entity都是无状态的，因此IdeaJDBC中没有持久态、游离态等概念，仅仅是一个对象而已。标识了@Entity注解的类在使用后会自动缓存映射配置，以减少多次使用反射的性能损耗。
-
+### **@Entity**
+标识一个对象是可映射的实体。注意，IdeaJDBC里的Entity都是无状态的，因此IdeaJDBC中没有持久态、游离态等概念，仅仅是一个对象而已。标识了@Entity注解的类在使用后会自动缓存映射配置，以减少多次使用反射的性能损耗。
 * **dataSet**
 
-    数据库表名
+    数据库表名，非必须，如未配置则使用类名转换为全大写后做为表名。
     
-    使用示例：
-    ```java
-     @Entity(dataSet="T_USER")
-     public class User {
-        ...
-     }
-     ```
+使用示例：
+```java
+@Entity(dataSet="T_USER")
+public class User {
+    ...
+}
+```
