@@ -9,7 +9,9 @@ IdeaJdbc是使用Annotation来进行映射配置的。目前使用的Annotation�
         表名
     
     使用示例：
-    `@Entity(dataSet="T_USER")
+    ```java
+     @Entity(dataSet="T_USER")
      public class User {
         ...
-     }`   
+     }
+     ```
