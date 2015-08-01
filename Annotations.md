@@ -5,3 +5,6 @@ IdeaJdbc是使用Annotation来进行映射配置的。目前使用的Annotation�
 * [@Property](@Property)
 * [@Transient](@Transient)
 * [@Ref](@Ref)
+* [@Sql](@Sql)
+* [@SqlQuery](@SqlQuery)
+* [@SqlUpdate](@SqlUpdate)
