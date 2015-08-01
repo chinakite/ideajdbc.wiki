@@ -9,7 +9,8 @@
 		@SqlQuery(name="all", sql="SELECT * FROM T_USER"),
 		@SqlQuery(name="oldMan", sql="SELECT u.C_ID, u.NAME, EMAIL, AGE FROM T_USER u WHERE AGE > 30"),
 		@SqlQuery(name="userOrder", sql="SELECT u2.C_ID as id, u2.NAME FROM (SELECT * FROM T_USER u1 WHERE u1.AGE > 30) u2")
-	}
+	},
+        updates={}
 )
 
 @Entity(dataSet="T_USER")
