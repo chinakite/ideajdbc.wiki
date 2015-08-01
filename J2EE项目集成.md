@@ -1,4 +1,4 @@
-一个J2EE集成IdeaJDBC是很简单的事。
+一个J2EE项目集成IdeaJDBC是很简单的事。
 
 1. 根据[第三方类库](第三方类库)中的说明和项目需要，将相应的jar包加到项目中，并配置好classpath。
     （目前还没有将IdeaJDBC加入到maven库，相对成熟以后会加入）
@@ -8,5 +8,10 @@
     ```java
     IdeaJdbcConfiguration.initConfig("myideajdbc.properties");
     ```
+    配置文件详见[配置文件](配置文件)。
 
 3. 如果你不需要与spring集成，那么现在就可以用ideajdbc了。
+
+4. 如果你想使用AOP的方式控制事务，参见：[事务控制](事务控制)
+
+5. 开始使用各种[Annotation](Annotations)注解实体，开始使用IdeaJDBC的愉快旅程吧！
