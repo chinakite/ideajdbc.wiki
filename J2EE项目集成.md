@@ -15,3 +15,10 @@
 4. 如果你想使用AOP的方式控制事务，参见：[事务控制](事务控制)
 
 5. 开始使用各种[Annotation](Annotations)注解实体，开始使用IdeaJDBC的愉快旅程吧！
+
+
+## 最佳实践
+
+1. 推荐使用一个Servlet类进行ideajdbc的初始化，这会提高ideajdbc的运行效率。
+
+2. 推荐使用AOP方式控制事务，AOP的好处不多说啦，总之棒棒哒！
